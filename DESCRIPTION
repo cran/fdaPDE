@@ -1,6 +1,6 @@
 Package: fdaPDE
-Version: 1.1-21
-Date: 2025-01-01
+Version: 1.1-24
+Date: 2026-06-03
 Title: Physics-Informed Spatial and Functional Data Analysis
 Authors@R: c(person("Eleonora", "Arnone", role = c("aut", "cre"),
 		     email = "eleonora.arnone@polimi.it"),
@@ -39,8 +39,8 @@ Authors@R: c(person("Eleonora", "Arnone", role = c("aut", "cre"),
 		            comment = "Author of included Triangle source files")
 		    )
 Maintainer: Eleonora Arnone <eleonora.arnone@polimi.it>
-Depends: R (>= 3.5.0), stats, grDevices, graphics, rgl, Matrix, plot3D,
-        methods
+Depends: R (>= 3.5.0), stats, grDevices, graphics, Matrix, methods,
+        rgl, plot3D
 LinkingTo: RcppEigen, Rcpp
 Suggests: MASS, testthat (>= 3.0.0)
 Description: An implementation of regression models with partial differential regularizations, making use of the Finite Element Method. The models efficiently handle data distributed over irregularly shaped domains and can comply with various conditions at the boundaries of the domain. A priori information about the spatial structure of the phenomenon under study can be incorporated in the model via the differential regularization. See Sangalli, L. M. (2021) <doi:10.1111/insr.12444> "Spatial Regression With Partial Differential Equation Regularisation" for an overview. The release 1.1-9 requires R (>= 4.2.0) to be installed on windows machines.
@@ -50,7 +50,7 @@ SystemRequirements: GNU make
 RoxygenNote: 7.2.3
 Encoding: UTF-8
 Config/testthat/edition: 3
-Packaged: 2025-01-03 13:58:20 UTC; aldoclemente
+Packaged: 2026-06-03 12:08:18 UTC; aldo
 Author: Eleonora Arnone [aut, cre],
   Aldo Clemente [aut],
   Laura M. Sangalli [aut],
@@ -80,4 +80,4 @@ Author: Eleonora Arnone [aut, cre],
   Andrea Vicini [ctb],
   David C. Sterratt [cph] (Author of included Triangle source files)
 Repository: CRAN
-Date/Publication: 2025-01-08 18:00:02 UTC
+Date/Publication: 2026-06-04 17:10:08 UTC
