@@ -1,6 +1,6 @@
 Package: fdaPDE
-Version: 1.1-24
-Date: 2026-06-03
+Version: 1.1-26
+Date: 2026-12-14
 Title: Physics-Informed Spatial and Functional Data Analysis
 Authors@R: c(person("Eleonora", "Arnone", role = c("aut", "cre"),
 		     email = "eleonora.arnone@polimi.it"),
@@ -50,7 +50,7 @@ SystemRequirements: GNU make
 RoxygenNote: 7.2.3
 Encoding: UTF-8
 Config/testthat/edition: 3
-Packaged: 2026-06-03 12:08:18 UTC; aldo
+Packaged: 2026-12-14 13:36:29 UTC; aldo
 Author: Eleonora Arnone [aut, cre],
   Aldo Clemente [aut],
   Laura M. Sangalli [aut],
@@ -80,4 +80,4 @@ Author: Eleonora Arnone [aut, cre],
   Andrea Vicini [ctb],
   David C. Sterratt [cph] (Author of included Triangle source files)
 Repository: CRAN
-Date/Publication: 2026-06-04 17:10:08 UTC
+Date/Publication: 2026-12-14 20:30:12 UTC

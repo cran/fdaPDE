@@ -1,4 +1,4 @@
-3aec097678d5611bf462866fa9edcb81 *DESCRIPTION
+254fe8c0c43d1d37e06a3020abbda670 *DESCRIPTION
 c69d0a432acdd9893d369620aba67fa8 *LICENSE.note
 d3c78f67f8c38d37b502768447658f1f *NAMESPACE
 4f0539482a07e8ee19b3c65448e7c30e *NEWS.md
@@ -139,15 +139,15 @@ e08ef4ad5e8c666d96103e8be2bef570 *src/FE_Assemblers_Solvers/Include/Pde_Expressi
 de8e41851fef2b60eaec60129eeb41e5 *src/FE_Assemblers_Solvers/Include/Spline.h
 3f8536e25bbb6b0c346b39ddb1d04c6a *src/FE_Assemblers_Solvers/Source/FEM_Eval.cpp
 a4ca8afc43a4def2d37cb0e59ba7f039 *src/FE_Assemblers_Solvers/Source/Integration.cpp
-070c8eddd4a282f0c1e55a8ab49ddb5c *src/FE_Assemblers_Solvers/Source/Kronecker_Product.cpp
+7b5b1c36089ff44e35d919c5bbf396ec *src/FE_Assemblers_Solvers/Source/Kronecker_Product.cpp
 a47a15dae3b590c2178ac8bbb4240431 *src/FPCA/Include/FPCA_Data.h
 b957abc3ae4268a380fcb3c411cb7bad *src/FPCA/Include/FPCA_Object.h
 f60a5f2beebf4409e0e167ad0e966868 *src/FPCA/Include/Mixed_FE_FPCA.h
 5364d61b971b6a4c4f77ce59efb5988c *src/FPCA/Include/Mixed_FE_FPCA_Factory.h
 2fb0a12c3908b7e6c0c76742e918393a *src/FPCA/Include/Mixed_FE_FPCA_imp.h
 118f21056e52d0a2cda62dd17392c6a6 *src/FPCA/Source/FPCA_Data.cpp
-0f5ec00678c64e35193c4837d58bc385 *src/FPCA/Source/FPCA_Object.cpp
-4e7cdeea27f4d44a920ef89739967229 *src/FPCA/Source/Mixed_FE_FPCA.cpp
+e101af7a2f65cc10674c40fe655a24c4 *src/FPCA/Source/FPCA_Object.cpp
+6e6f8cf92ebebbf3359a1d8ce65723ba *src/FPCA/Source/Mixed_FE_FPCA.cpp
 5575ed462af4d6d8d1ab771082525712 *src/FPCA/Source/Rfun_Smooth_FPCA.cpp
 eebd577c8d55ebea757d576969eb5857 *src/FdaPDE.h
 77109655f39a7202f90fd2cc409b98c0 *src/FdaPDE_init.c
